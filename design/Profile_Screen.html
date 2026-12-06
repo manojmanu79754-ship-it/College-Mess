@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Mess — Profile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1bdf62cbb11c2ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B35',
+        'on-primary': '#242424',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5D1900',
+        'primary-text': '#AB3500',
+        'secondary': '#FFFFFF',
+        'on-secondary': '#242424',
+        'accent': '#2E9D59',
+        'on-accent': '#00210C',
+        'accent-container': '#C3FFCE',
+        'on-accent-container': '#00391A',
+        'accent-text': '#006D37',
+        'surface': '#FFF9F4',
+        'surface-card': '#FFFFFF',
+        'surface-container': '#F6F0EB',
+        'on-surface': '#242424',
+        'on-surface-muted': '#615E5A',
+        'outline': '#E7E1DD',
+        'error': '#D92D20',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFEEDE',
+        'on-warning-container': '#472A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[393px] mx-auto bg-surface flex flex-col pb-24">
+    <!-- Top Header -->
+    <header class="px-4 pt-5 pb-3 flex items-center justify-between gap-3">
+      <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Student Profile</h1>
+      <a href="../notifications/Notifications.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Notifications" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-card text-on-surface border border-outline shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+      </a>
+    </header>
+
+    <main class="px-4 flex flex-col gap-5">
+      <!-- Student Identity Card -->
+      <section class="bg-surface-card rounded-xl p-5 border border-outline shadow-sm flex items-center gap-4">
+        <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-primary shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlUQ50jXcm2PE3LhFxPSWE8jExcPYBvwfuyT5b4eNiH07XzhAjLi-PZDgySjFYwEWazDqs-pNq5jU6XPsCeh_6gzW2yisllqId45JAKQmhlrocEmxtelJpptejTXi8AulHxbzNfpyWju56FtLHhtk1z6pOAyswPWAdcUt4DwI3MfCRqb7F9brgvBBSU-2_NtW7WsECykE0M0_wEHIrpddrOSG5l9JU9fIlP2eW3QKoLZKd6o_Q" alt="Manoj Kumar" class="w-full h-full object-cover" data-stitch-original-src="004de9dd47d21acc===../../images/avatar_manoj.jpg">
+        </div>
+        <div class="flex flex-col gap-0.5">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Manoj Kumar</h2>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-primary-text tabular-nums">USN: 1MS23CS042</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">B.E. Computer Science &amp; Engineering</span>
+        </div>
+      </section>
+
+      <!-- Contact Details -->
+      <section class="bg-surface-card rounded-xl p-4 border border-outline shadow-sm flex flex-col gap-3">
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-[20px] text-primary-text" aria-hidden="true">mail</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Email</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">manoj.cs23@campus.edu</span>
+          </div>
+        </div>
+        <div class="border-t border-outline pt-3 flex items-center gap-3">
+          <span class="material-symbols-outlined text-[20px] text-primary-text" aria-hidden="true">call</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-muted">Phone Number</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface tabular-nums">+91 98765 43210</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Campus Mess Services -->
+      <section class="bg-surface-card rounded-xl border border-outline shadow-sm divide-y divide-outline">
+        <a href="../attendance/Attendance.html" class="p-4 flex items-center justify-between gap-3 hover:bg-surface-container">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-primary-text" aria-hidden="true">analytics</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Meal Attendance</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-muted" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../feedback/Feedback.html" class="p-4 flex items-center justify-between gap-3 hover:bg-surface-container">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-primary-text" aria-hidden="true">star_rate</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Food Feedback</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-muted" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="../complaint/Complaint.html" class="p-4 flex items-center justify-between gap-3 hover:bg-surface-container">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-primary-text" aria-hidden="true">report_problem</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Raise a Complaint</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-muted" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+      <!-- Account Settings -->
+      <section class="bg-surface-card rounded-xl border border-outline shadow-sm divide-y divide-outline">
+        <button type="button" onclick="alert(&#39;Edit Profile modal opened&#39;)" class="w-full p-4 flex items-center justify-between gap-3 hover:bg-surface-container text-left">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-on-surface" aria-hidden="true">edit</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Edit Profile</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-muted" aria-hidden="true">chevron_right</span>
+        </button>
+        <button type="button" onclick="alert(&#39;Change Password link sent to manoj.cs23@campus.edu&#39;)" class="w-full p-4 flex items-center justify-between gap-3 hover:bg-surface-container text-left">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-on-surface" aria-hidden="true">lock_reset</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Change Password</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-muted" aria-hidden="true">chevron_right</span>
+        </button>
+      </section>
+
+      <!-- Logout -->
+      <a href="../login/Login.html" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-error-container text-on-error-container font-label">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Logout</span>
+      </a>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (Profile Active) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[393px] mx-auto bg-surface-card border-t border-outline px-2 py-2 shadow-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../menu/Menu.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Menu</span>
+        </a>
+        <a href="../meal-booking/MealBooking.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Bookings</span>
+        </a>
+        <a href="../payment/Payment.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Payments</span>
+        </a>
+        <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-primary-text">
+          <span class="px-3 py-0.5 rounded-full bg-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+
+</body></html>

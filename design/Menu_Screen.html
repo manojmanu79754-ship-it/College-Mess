@@ -1,0 +1,297 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Mess — Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1bdf62cbb11c2ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B35',
+        'on-primary': '#242424',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5D1900',
+        'primary-text': '#AB3500',
+        'secondary': '#FFFFFF',
+        'on-secondary': '#242424',
+        'accent': '#2E9D59',
+        'on-accent': '#00210C',
+        'accent-container': '#C3FFCE',
+        'on-accent-container': '#00391A',
+        'accent-text': '#006D37',
+        'surface': '#FFF9F4',
+        'surface-card': '#FFFFFF',
+        'surface-container': '#F6F0EB',
+        'on-surface': '#242424',
+        'on-surface-muted': '#615E5A',
+        'outline': '#E7E1DD',
+        'error': '#D92D20',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFEEDE',
+        'on-warning-container': '#472A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[393px] mx-auto bg-surface flex flex-col pb-24">
+    <!-- Top Header -->
+    <header class="px-4 pt-5 pb-3 flex items-center justify-between gap-3">
+      <div class="flex flex-col">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Saturday, 6 Dec 2026</span>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Daily Mess Menu</h1>
+      </div>
+      <a href="../notifications/Notifications.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Notifications" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-card text-on-surface border border-outline shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+      </a>
+    </header>
+
+    <main class="px-4 flex flex-col gap-5">
+      <!-- Meal Category Filter Chips -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1">
+        <button type="button" onclick="selectMenuCategory(&#39;all&#39;, this)" data-component-id="chip-action-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="menu-tab inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-primary text-on-primary font-label shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">All</span>
+        </button>
+        <button type="button" onclick="selectMenuCategory(&#39;breakfast&#39;, this)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="menu-tab inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-card border border-outline text-on-surface font-label shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Breakfast</span>
+        </button>
+        <button type="button" onclick="selectMenuCategory(&#39;lunch&#39;, this)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="menu-tab inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-card border border-outline text-on-surface font-label shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Lunch</span>
+        </button>
+        <button type="button" onclick="selectMenuCategory(&#39;snacks&#39;, this)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="menu-tab inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-card border border-outline text-on-surface font-label shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Snacks</span>
+        </button>
+        <button type="button" onclick="selectMenuCategory(&#39;dinner&#39;, this)" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="menu-tab inline-flex items-center justify-center min-h-[40px] px-4 py-2 rounded-full bg-surface-card border border-outline text-on-surface font-label shrink-0">
+          <span data-design-text-token="label-md" class="font-label text-label-md">Dinner</span>
+        </button>
+      </div>
+
+      <!-- Featured Horizontal Meal Cards -->
+      <section class="flex flex-col gap-2.5">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Popular Today</h2>
+        <div class="grid grid-cols-2 gap-3 items-stretch">
+          <a href="../meal-booking/MealBooking.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card rounded-lg overflow-hidden border border-outline shadow-sm flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqHkzfOCbuXn2DwJK5kZxLXcl2_OivPCa6U40iKc2UsGV-OQ7Ou__OhZaNr1cFsxpK6VbFk9MPE0S8u-D7TwYb6wwl0ppCacEylZmMfR0gCZwOuz0XqtoPKlbmRafgEBFEhhFMmjW7vm8ObeRseAd0E2eABWAoGSA-x9N5W4_O9QjO_IXfeCJ0zjVmLV2HFMgkbs8KP_PB9UkTI03ADAaOC_RfbAp5JBTMI9FUc3JjkXMeNqBFkq9qgymcBh5I" alt="Weekend Paneer Special Thali" class="w-full h-28 object-cover" data-stitch-original-src="2333acfa3ec9900b===../../images/todays_special_thali.jpg">
+            <div class="p-3 flex flex-col justify-between gap-1.5 flex-1">
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text">Available</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Special Thali</h3>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">12:30 PM – 2:30 PM</span>
+            </div>
+          </a>
+          <a href="../meal-booking/MealBooking.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface-card rounded-lg overflow-hidden border border-outline shadow-sm flex flex-col h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgOwDK8rpQspF3XCdylDv3WIFNbPSfZgMpZ7-sLurfsJoNn8MFzJUchZje7NlB6twckvgp2GZPW_Nq3bW5nzO879ryWbH7l-rE8lycCEQjFBjrU1TyI8XpLiibELoVwH41E4WeA_b_Ikeph-UaoV_9GFA3G9EsRQVB3q6zl8QgngDhJ6YwmiqLgYC1KFsmOhtC5w--Uo6QR3j1nxhehkU0KLS49LSDJZnCqBpzcVVkrslzIUu18q-I-CQODCnDGQ" alt="Masala Dosa &amp; Sambar" class="w-full h-28 object-cover" data-stitch-original-src="bb18a7e675925d7a===../../images/breakfast_masala_dosa.jpg">
+            <div class="p-3 flex flex-col justify-between gap-1.5 flex-1">
+              <div class="flex flex-col gap-0.5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-accent-text">Served Now</span>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Masala Dosa</h3>
+              </div>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">7:30 AM – 9:30 AM</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- All Meals Vertical Cards -->
+      <section class="flex flex-col gap-3">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">All Meals</h2>
+
+        <!-- Breakfast -->
+        <a id="breakfast" href="../meal-booking/MealBooking.html" data-category="breakfast" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="meal-card bg-surface-card rounded-lg overflow-hidden border border-outline shadow-sm flex flex-col">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgOwDK8rpQspF3XCdylDv3WIFNbPSfZgMpZ7-sLurfsJoNn8MFzJUchZje7NlB6twckvgp2GZPW_Nq3bW5nzO879ryWbH7l-rE8lycCEQjFBjrU1TyI8XpLiibELoVwH41E4WeA_b_Ikeph-UaoV_9GFA3G9EsRQVB3q6zl8QgngDhJ6YwmiqLgYC1KFsmOhtC5w--Uo6QR3j1nxhehkU0KLS49LSDJZnCqBpzcVVkrslzIUu18q-I-CQODCnDGQ" alt="Masala Dosa &amp; Sambar" class="w-full h-36 object-cover" data-stitch-original-src="bb18a7e675925d7a===../../images/breakfast_masala_dosa.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-card text-on-surface font-label text-label-sm shadow-sm" data-design-text-token="label-sm">Breakfast</span>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm shadow-sm" data-design-text-token="label-sm">Available</span>
+          </div>
+          <div class="p-4 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Masala Dosa &amp; Sambar</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-text tabular-nums">7:30 AM – 9:30 AM</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Crispy golden dosa stuffed with spiced potato, served with coconut chutney, hot sambar, and filter coffee.</p>
+          </div>
+        </a>
+
+        <a href="../meal-booking/MealBooking.html" data-category="breakfast" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="meal-card bg-surface-card rounded-lg p-3 border border-outline shadow-sm flex items-center gap-3.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCA5DYBZBGi9LN8-3fLI8XoR0EPu4Bt_UEKlAKrKf0ZjkdnIVMKqXMFeaJ-27kfbFjyz1BLvkN_q37KY7NZeWnfYayeK7mfDEjc5H1AKxkoqOAN5x4RSUK9h6C3LXT6ip6vve1miF9z-XlT7S3RFyXKpROCfjIlUdst0n4xSB1_zj1pNKvkF-OgJzGU2TiLRZE6pctAvRaj6Wtr3xtqxypLgRtGo4xGb7BzPgC7NfUlCmiDj3Ss_r0etpyEs_g" alt="Kanda Poha &amp; Sev" class="w-20 h-20 rounded-md object-cover shrink-0" data-stitch-original-src="553e290a2f623fe7===../../images/breakfast_poha_upma.jpg">
+          <div class="flex-1 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kanda Poha &amp; Sev</h3>
+              <span class="px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Available</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Flattened rice with roasted peanuts &amp; fresh coriander</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-text tabular-nums">Breakfast • 7:30 AM – 9:30 AM</span>
+          </div>
+        </a>
+
+        <!-- Lunch -->
+        <a id="lunch" href="../meal-booking/MealBooking.html" data-category="lunch" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="meal-card bg-surface-card rounded-lg overflow-hidden border border-outline shadow-sm flex flex-col">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBMMFDch76Bs9l4T-ML_yKbxbEI3O4COvk6Mbmz7_J1vuqQFtuBpVZUbOtYlfHayO38sHr9bz5wGpJhEyVZi5sJCG-6uMcg2_IzVQhWxaKw4X61o3V1Ttr2x_ena3RolmvUUScWWgFyjZGld7iTg2hss75iNMBaHcWi_7iITufpD0HIN5Qyowkqsdey9jLguiqB9UAr9csMRl031wbBHee-qtud2e9DCmgheR7bYhS3BE4qTQsGyZGyoo40w" alt="Punjabi Rajma Chawal" class="w-full h-36 object-cover" data-stitch-original-src="8781973ef2373a2e===../../images/lunch_rajma_chawal.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-card text-on-surface font-label text-label-sm shadow-sm" data-design-text-token="label-sm">Lunch</span>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm shadow-sm" data-design-text-token="label-sm">Available</span>
+          </div>
+          <div class="p-4 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Punjabi Rajma Chawal</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-text tabular-nums">12:30 PM – 2:30 PM</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Slow-simmered red kidney beans curry with steamed basmati rice, boondi raita, and mint chutney.</p>
+          </div>
+        </a>
+
+        <!-- Snacks -->
+        <a id="snacks" href="../meal-booking/MealBooking.html" data-category="snacks" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="meal-card bg-surface-card rounded-lg p-3 border border-outline shadow-sm flex items-center gap-3.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCONEJKp2jp_SIIGJKESZnFbiMaQOG6aNIRUiHOTD70-v_1LH4yZ4SJWA3Vu89l-zq29OesfU5_oVufVDbxsD_whomRz7Re-Q3qcTvhsSnUtq_mfEL_gWAsQ0P46y_FNJQyNRpIOZLW-OaNzXBSlOAsBo-gn6XNpMA4jv3iCyxcA7-kGD4nd9jw2kyaBalM0yOwyRdsokMJctlChoDWs8Hhm1Al0lGF7cNnRApwEqiB9GaaK5IfRdaYyUgOFg" alt="Samosa &amp; Masala Chai" class="w-20 h-20 rounded-md object-cover shrink-0" data-stitch-original-src="c46bc80f732d76ad===../../images/snacks_samosa_chai.jpg">
+          <div class="flex-1 flex flex-col gap-1">
+            <div class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Samosa &amp; Masala Chai</h3>
+              <span class="px-2 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0" data-design-text-token="label-sm">Opens 4 PM</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Crispy punjabi samosas with tamarind chutney</p>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-text tabular-nums">Snacks • 4:30 PM – 5:45 PM</span>
+          </div>
+        </a>
+
+        <!-- Dinner -->
+        <a id="dinner" href="../meal-booking/MealBooking.html" data-category="dinner" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="meal-card bg-surface-card rounded-lg overflow-hidden border border-outline shadow-sm flex flex-col">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC32iMqIZ3N3eBf8NyywGulFvSul-d1ppTx21UyKCv6Xw1dfh8N5-jOWpQUE2v7oIgX8mw-OpOvE1xOnCoqQPkTVOP0m_qGKL_qNI-w6kDgqLkl62Ed-6jEMXY63BHFWGnh2pavrax5T1gtDl1ws-KDiEkrGtrkHlrmELu8GVTws_ZBHI0pX3U3dWAQ2EYl5miq9BPNYFMpXkVVZLwT4Dv-VnGcFYkmTjIK9d0HZq5dkIKUZ4lJk7cXrsmM75Q" alt="Paneer Butter Masala &amp; Phulka" class="w-full h-36 object-cover" data-stitch-original-src="bea97c1f431f77a6===../../images/dinner_paneer_tikka.jpg">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-card text-on-surface font-label text-label-sm shadow-sm" data-design-text-token="label-sm">Dinner</span>
+            <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm shadow-sm" data-design-text-token="label-sm">Pre-Book</span>
+          </div>
+          <div class="p-4 flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Paneer Butter Masala &amp; Phulka</h3>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-text tabular-nums">7:30 PM – 9:30 PM</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Creamy cottage cheese gravy, 4 soft whole-wheat phulkas, yellow dal tadka, and fresh green salad.</p>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (Menu Active) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[393px] mx-auto bg-surface-card border-t border-outline px-2 py-2 shadow-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../menu/Menu.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-primary-text">
+          <span class="px-3 py-0.5 rounded-full bg-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant_menu</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Menu</span>
+        </a>
+        <a href="../meal-booking/MealBooking.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Bookings</span>
+        </a>
+        <a href="../payment/Payment.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Payments</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function selectMenuCategory(cat, btn) {
+      document.querySelectorAll('.menu-tab').forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+        b.classList.add('bg-surface-card', 'border', 'border-outline', 'text-on-surface');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.remove('bg-surface-card', 'border', 'border-outline', 'text-on-surface');
+      btn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+      btn.setAttribute('aria-pressed', 'true');
+
+      document.querySelectorAll('.meal-card').forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        card.classList.toggle('hidden', cat !== 'all' && cardCat !== cat);
+      });
+    }
+  </script>
+
+
+</body></html>

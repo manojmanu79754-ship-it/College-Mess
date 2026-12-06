@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Mess — Feedback</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1bdf62cbb11c2ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B35',
+        'on-primary': '#242424',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5D1900',
+        'primary-text': '#AB3500',
+        'secondary': '#FFFFFF',
+        'on-secondary': '#242424',
+        'accent': '#2E9D59',
+        'on-accent': '#00210C',
+        'accent-container': '#C3FFCE',
+        'on-accent-container': '#00391A',
+        'accent-text': '#006D37',
+        'surface': '#FFF9F4',
+        'surface-card': '#FFFFFF',
+        'surface-container': '#F6F0EB',
+        'on-surface': '#242424',
+        'on-surface-muted': '#615E5A',
+        'outline': '#E7E1DD',
+        'error': '#D92D20',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFEEDE',
+        'on-warning-container': '#472A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[393px] mx-auto bg-surface flex flex-col pb-8">
+    <!-- Top Contextual Header -->
+    <header class="px-4 pt-5 pb-3 flex items-center gap-3">
+      <a href="../profile/Profile.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Profile" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-card text-on-surface border border-outline shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <div class="flex flex-col">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Food Feedback</h1>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Help us improve daily mess meals</p>
+      </div>
+    </header>
+
+    <main class="px-4 flex flex-col gap-5">
+      <form class="bg-surface-card rounded-xl p-5 border border-outline shadow-sm flex flex-col gap-5" onsubmit="event.preventDefault(); document.getElementById(&#39;feedback-toast&#39;).classList.remove(&#39;hidden&#39;);">
+        <!-- Rating Rows -->
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Food Quality</span>
+            <div class="flex items-center gap-1" data-rating-group="quality">
+              <button type="button" onclick="setStars(&#39;quality&#39;, 1)" aria-label="1 star" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;quality&#39;, 2)" aria-label="2 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;quality&#39;, 3)" aria-label="3 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;quality&#39;, 4)" aria-label="4 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;quality&#39;, 5)" aria-label="5 stars" class="star-btn text-outline"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Taste</span>
+            <div class="flex items-center gap-1" data-rating-group="taste">
+              <button type="button" onclick="setStars(&#39;taste&#39;, 1)" aria-label="1 star" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;taste&#39;, 2)" aria-label="2 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;taste&#39;, 3)" aria-label="3 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;taste&#39;, 4)" aria-label="4 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;taste&#39;, 5)" aria-label="5 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cleanliness</span>
+            <div class="flex items-center gap-1" data-rating-group="cleanliness">
+              <button type="button" onclick="setStars(&#39;cleanliness&#39;, 1)" aria-label="1 star" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;cleanliness&#39;, 2)" aria-label="2 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;cleanliness&#39;, 3)" aria-label="3 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;cleanliness&#39;, 4)" aria-label="4 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;cleanliness&#39;, 5)" aria-label="5 stars" class="star-btn text-outline"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Service</span>
+            <div class="flex items-center gap-1" data-rating-group="service">
+              <button type="button" onclick="setStars(&#39;service&#39;, 1)" aria-label="1 star" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;service&#39;, 2)" aria-label="2 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;service&#39;, 3)" aria-label="3 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;service&#39;, 4)" aria-label="4 stars" class="star-btn text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+              <button type="button" onclick="setStars(&#39;service&#39;, 5)" aria-label="5 stars" class="star-btn text-outline"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feedback Text Area -->
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Additional Comments</span>
+          <textarea rows="4" placeholder="Share what you liked or what can be improved..." class="w-full p-3.5 rounded-md bg-surface border border-outline text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-2 focus:ring-primary-container focus:outline-none"></textarea>
+        </label>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-full bg-primary text-on-primary font-label shadow-sm transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Submit Feedback</span>
+        </button>
+
+        <div id="feedback-toast" class="hidden rounded-lg p-3 bg-accent-container text-on-accent-container flex items-center gap-2">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Thank you! Your feedback was shared with the mess committee.</span>
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <script>
+    function setStars(group, count) {
+      const container = document.querySelector('[data-rating-group="' + group + '"]');
+      container.querySelectorAll('.star-btn').forEach((btn, idx) => {
+        btn.classList.toggle('text-primary', idx < count);
+        btn.classList.toggle('text-outline', idx >= count);
+      });
+    }
+  </script>
+
+
+</body></html>

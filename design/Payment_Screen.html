@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Mess — Payment</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1bdf62cbb11c2ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B35',
+        'on-primary': '#242424',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5D1900',
+        'primary-text': '#AB3500',
+        'secondary': '#FFFFFF',
+        'on-secondary': '#242424',
+        'accent': '#2E9D59',
+        'on-accent': '#00210C',
+        'accent-container': '#C3FFCE',
+        'on-accent-container': '#00391A',
+        'accent-text': '#006D37',
+        'surface': '#FFF9F4',
+        'surface-card': '#FFFFFF',
+        'surface-container': '#F6F0EB',
+        'on-surface': '#242424',
+        'on-surface-muted': '#615E5A',
+        'outline': '#E7E1DD',
+        'error': '#D92D20',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFEEDE',
+        'on-warning-container': '#472A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[393px] mx-auto bg-surface flex flex-col pb-24">
+    <!-- Top Header -->
+    <header class="px-4 pt-5 pb-3 flex items-center justify-between gap-3">
+      <div class="flex flex-col">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Mess Wallet &amp; Dues</span>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Mess Payments</h1>
+      </div>
+      <a href="../notifications/Notifications.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Notifications" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-card text-on-surface border border-outline shadow-sm shrink-0">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+      </a>
+    </header>
+
+    <main class="px-4 flex flex-col gap-5">
+      <!-- Current Mess Balance Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-card rounded-xl p-5 border border-outline shadow-sm flex flex-col gap-4">
+        <div class="flex items-start justify-between gap-2">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-muted">Current Mess Balance</span>
+            <p data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface tabular-nums mt-0.5">₹3,250</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm" data-design-text-token="label-sm">Active Plan</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3 pt-2 border-t border-outline">
+          <div class="flex flex-col">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Monthly Mess Fee</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">₹3,500 / mo</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Pending Payment</span>
+            <span id="pending-amount" data-design-text-token="title-md" class="font-title text-title-md text-primary-text tabular-nums">₹1,200 due</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Pending Dues Action Card -->
+      <article id="pending-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-primary-container rounded-xl p-4 border border-outline flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-container">Due by 10 Dec 2026</span>
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-primary-container">January Mess Advance</h2>
+          </div>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-primary-container tabular-nums">₹1,200</span>
+        </div>
+        <button id="pay-now-btn" type="button" onclick="processPayment()" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-primary text-on-primary font-label shadow-sm transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">payments</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Pay ₹1,200 Now</span>
+        </button>
+      </article>
+
+      <!-- Payment Success Notice -->
+      <div id="pay-success" class="hidden rounded-lg p-3.5 bg-accent-container text-on-accent-container flex items-center gap-2.5">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Payment of ₹1,200 successful! Receipt #TXN-9084 generated.</span>
+      </div>
+
+      <!-- Payment History -->
+      <section class="flex flex-col gap-3">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Payment History</h2>
+
+        <article class="bg-surface-card rounded-lg p-4 border border-outline shadow-sm flex flex-col gap-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">December Mess Fee</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">01 Dec 2026 • UPI #TXN-8841</p>
+            </div>
+            <div class="flex flex-col items-end gap-1">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">₹3,500</span>
+              <span class="px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm" data-design-text-token="label-sm">Paid</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-end pt-1 border-t border-outline">
+            <button type="button" onclick="alert(&#39;Receipt #TXN-8841 opened for ₹3,500&#39;)" class="inline-flex items-center gap-1.5 text-primary-text font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-md">View Receipt</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="bg-surface-card rounded-lg p-4 border border-outline shadow-sm flex flex-col gap-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">November Mess Fee</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted tabular-nums">02 Nov 2026 • UPI #TXN-7910</p>
+            </div>
+            <div class="flex flex-col items-end gap-1">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">₹3,500</span>
+              <span class="px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm" data-design-text-token="label-sm">Paid</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-end pt-1 border-t border-outline">
+            <button type="button" onclick="alert(&#39;Receipt #TXN-7910 opened for ₹3,500&#39;)" class="inline-flex items-center gap-1.5 text-primary-text font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-md">View Receipt</span>
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Fixed Bottom Navigation Bar (Payments Active) -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-40 max-w-[393px] mx-auto bg-surface-card border-t border-outline px-2 py-2 shadow-sm">
+      <div class="grid grid-cols-5 items-center">
+        <a href="../home/Home.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+        </a>
+        <a href="../menu/Menu.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant_menu</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Menu</span>
+        </a>
+        <a href="../meal-booking/MealBooking.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Bookings</span>
+        </a>
+        <a href="../payment/Payment.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-primary-text">
+          <span class="px-3 py-0.5 rounded-full bg-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">account_balance_wallet</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Payments</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center justify-center gap-1 py-1 rounded-lg text-on-surface-muted hover:text-on-surface">
+          <span class="px-3 py-0.5 rounded-full flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    function processPayment() {
+      document.getElementById('pending-card').classList.add('hidden');
+      document.getElementById('pay-success').classList.remove('hidden');
+      document.getElementById('pending-amount').textContent = '₹0 due';
+      document.getElementById('pending-amount').classList.remove('text-primary-text');
+      document.getElementById('pending-amount').classList.add('text-accent-text');
+    }
+  </script>
+
+
+</body></html>

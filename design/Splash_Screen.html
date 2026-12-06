@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Mess — Splash</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f1bdf62cbb11c2ba===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FF6B35',
+        'on-primary': '#242424',
+        'primary-container': '#FFEDE8',
+        'on-primary-container': '#5D1900',
+        'primary-text': '#AB3500',
+        'secondary': '#FFFFFF',
+        'on-secondary': '#242424',
+        'accent': '#2E9D59',
+        'on-accent': '#00210C',
+        'accent-container': '#C3FFCE',
+        'on-accent-container': '#00391A',
+        'accent-text': '#006D37',
+        'surface': '#FFF9F4',
+        'surface-card': '#FFFFFF',
+        'surface-container': '#F6F0EB',
+        'on-surface': '#242424',
+        'on-surface-muted': '#615E5A',
+        'outline': '#E7E1DD',
+        'error': '#D92D20',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690001',
+        'warning': '#F59E0B',
+        'on-warning': '#2A1700',
+        'warning-container': '#FFEEDE',
+        'on-warning-container': '#472A00',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen w-full max-w-[393px] mx-auto bg-surface flex flex-col justify-between px-6 py-10">
+    <!-- Top Brand Mark -->
+    <header class="flex items-center justify-center gap-2 pt-2">
+      <div class="w-11 h-11 rounded-lg bg-primary flex items-center justify-center shadow-sm">
+        <span class="material-symbols-outlined text-[24px] text-on-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">restaurant</span>
+      </div>
+      <div class="flex flex-col">
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface leading-none">Campus Mess</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-text">Hostel Dining</span>
+      </div>
+    </header>
+
+    <!-- Center Illustration & Tagline -->
+    <section class="flex flex-col items-center text-center gap-6 my-auto py-6">
+      <div class="w-64 h-64 rounded-xl bg-surface-card p-4 border border-outline shadow-sm flex items-center justify-center overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLj0N6TM5DelcnO7v56bKhnOJYiUgRV2gMVjeqK4JUzsdOn1QFBqWNHPfmFhTMTiAC_3fpBC3NzUXQhIlemBLMUBiav8UL7mu-bzxNYCGWf_p3QymjVOmuzLDFtQ185w-hqjqad-xbrSjsUXKL4o5yubgJPiPQjRHXsTZtdnPI0uuwPrvupa2s-NeLEXdGj__Enn56KX7O1ZUafR4tbskRgZtdxM8iu7l35Xyc9T5WqEkcSg6ZHS7yYCLfXqxYMED1dw" alt="Freshly prepared Campus Mess meal bowl" class="w-full h-full object-cover rounded-lg" data-stitch-original-src="97bc9ca7ef5c2e49===../../images/splash_food_illustration.jpg">
+      </div>
+
+      <div class="flex flex-col items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent-container text-on-accent-container font-label">
+          <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">eco</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Fresh • Hygienic • Daily</span>
+        </span>
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance mt-1">
+          Campus Mess
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted text-pretty max-w-[280px]">
+          Explore daily menus, book your meals in seconds, and track your campus dining effortlessly.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <footer class="flex flex-col gap-3 pb-2">
+      <a href="../login/Login.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 min-h-12 px-6 py-3 rounded-full bg-primary text-on-primary font-label shadow-sm transition-transform duration-state-change ease-state-change active:scale-[0.98]">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Get Started</span>
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+      </a>
+      <p class="text-center">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">New student? </span>
+        <a href="../registration/Registration.html" data-design-text-token="label-md" class="font-label text-label-md text-primary-text hover:underline">Create account</a>
+      </p>
+    </footer>
+  </main>
+
+
+</body></html>

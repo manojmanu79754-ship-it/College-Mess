@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6B35;
+  --color-on-primary: #242424;
+  --color-primary-container: #FFEDE8;
+  --color-on-primary-container: #5D1900;
+  --color-primary-text: #AB3500;
+
+  --color-secondary: #FFFFFF;
+  --color-on-secondary: #242424;
+
+  --color-accent: #2E9D59;
+  --color-on-accent: #00210C;
+  --color-accent-container: #C3FFCE;
+  --color-on-accent-container: #00391A;
+  --color-accent-text: #006D37;
+
+  --color-surface: #FFF9F4;
+  --color-surface-card: #FFFFFF;
+  --color-surface-container: #F6F0EB;
+  --color-on-surface: #242424;
+  --color-on-surface-muted: #615E5A;
+  --color-outline: #E7E1DD;
+
+  --color-error: #D92D20;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFEDEA;
+  --color-on-error-container: #690001;
+
+  --color-warning: #F59E0B;
+  --color-on-warning: #2A1700;
+  --color-warning-container: #FFEEDE;
+  --color-on-warning-container: #472A00;
+
+  --font-display: "Poppins", sans-serif;
+  --font-headline: "Poppins", sans-serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

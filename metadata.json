@@ -1,0 +1,6 @@
+{
+  "name": "Campus Mess",
+  "description": "Explore daily hostel mess menus, book meals in seconds, manage mess dues, and track dining attendance effortlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
